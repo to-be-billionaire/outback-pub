@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Drive File Uploader</title>
+<style>
+  :root { --fg: #1b2228; --muted: #5a6670; --accent: #2f7d6d; --bg: #ffffff; --line: #d5dbe0; }
+  @media (prefers-color-scheme: dark) { :root { --fg: #e3e8ec; --muted: #98a5ae; --accent: #5cb8a4; --bg: #13181c; --line: #2f3a42; } }
+  body { margin: 0; background: var(--bg); color: var(--fg); font-family: system-ui, -apple-system, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; line-height: 1.65; }
+  main { max-width: 720px; margin: 0 auto; padding: 40px 16px 64px; }
+  h1 { font-size: 26px; margin: 0 0 12px; }
+  h2 { font-size: 18px; margin: 28px 0 8px; }
+  p, li { max-width: 68ch; }
+  a { color: var(--accent); }
+  code { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: .92em; }
+  .muted { color: var(--muted); font-size: 14px; }
+  hr { border: 0; border-top: 1px solid var(--line); margin: 32px 0; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Drive File Uploader</h1>
+  <p>A private tool. Once a day it uploads files to a folder in its owner's Google Drive account.</p>
+  <ul>
+    <li>Only its owners use it. It is not offered to the public.</li>
+    <li>It asks only for the Google Drive scope <code>drive.file</code>, so it can see and change only the files and folders that it created itself. It cannot read any other file in the Drive.</li>
+  </ul>
+  <p><a href="privacy.html">Privacy policy</a></p>
+
+  <hr>
+
+  <h2 lang="ko">Drive File Uploader</h2>
+  <p lang="ko">개인용 도구입니다. 하루 한 번 소유자의 구글드라이브 계정 폴더에 파일을 올립니다.</p>
+  <ul lang="ko">
+    <li>소유자만 쓰며 외부에 제공하지 않습니다.</li>
+    <li>구글드라이브 권한은 <code>drive.file</code>만 요청합니다. 이 앱이 직접 만든 파일과 폴더만 보고 바꿀 수 있고, 드라이브의 다른 파일은 읽지 못합니다.</li>
+  </ul>
+  <p lang="ko"><a href="privacy.html">개인정보처리방침</a></p>
+  <p class="muted">Last updated 2026-12-27</p>
+</main>
+</body>
+</html>
